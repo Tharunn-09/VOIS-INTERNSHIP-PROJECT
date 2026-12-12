@@ -119,9 +119,7 @@ VOIS-INTERNSHIP-PROJECT/
 ├── app.py                                       # AquaAnalytics 6-tab Streamlit dashboard
 ├── water_potability.csv                         # Source dataset (3,276 rows × 10 columns)
 ├── requirements.txt                             # Pinned Python dependencies for deployment
-├── PPT_Presentation_Guide.txt                   # 10-slide PPT text guide & technical notes
 ├── Major_Project_WaterQualityPrediction.docx    # VOIS AICTE project brief
-├── VOIS_Major_Project_PPT_Submission_Template.pptx
 └── README.md
 ```
 
