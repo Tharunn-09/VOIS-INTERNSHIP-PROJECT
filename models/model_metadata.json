@@ -1,0 +1,46 @@
+{
+  "dataset": "water_potability.csv",
+  "n_samples": 3276,
+  "train_samples": 2620,
+  "test_samples": 656,
+  "features": [
+    "ph",
+    "Hardness",
+    "Solids",
+    "Chloramines",
+    "Sulfate",
+    "Conductivity",
+    "Organic_carbon",
+    "Trihalomethanes",
+    "Turbidity"
+  ],
+  "train_medians": {
+    "ph": 7.035036795196814,
+    "Hardness": 196.92806093779086,
+    "Solids": 20866.335842223954,
+    "Chloramines": 7.118161983426347,
+    "Sulfate": 333.073545745888,
+    "Conductivity": 424.94133573042495,
+    "Organic_carbon": 14.214779561341032,
+    "Trihalomethanes": 66.56570894421057,
+    "Turbidity": 3.9696018473949692
+  },
+  "best_model": "Tuned Random Forest (SimpleImputer median + RandomForestClassifier)",
+  "best_params": {
+    "clf__n_estimators": 600,
+    "clf__min_samples_leaf": 4,
+    "clf__max_features": null,
+    "clf__max_depth": 14,
+    "clf__class_weight": "balanced_subsample"
+  },
+  "cv_roc_auc": 0.6980429151599855,
+  "test_metrics_default_threshold": {
+    "threshold": 0.5,
+    "accuracy": 0.6692073170731707,
+    "precision": 0.6153846153846154,
+    "recall": 0.40625,
+    "f1_score": 0.4894117647058824,
+    "roc_auc": 0.678916015625
+  },
+  "cv_optimal_f1_threshold": 0.38830307991208013
+}
